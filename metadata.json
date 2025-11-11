@@ -1,0 +1,5 @@
+{
+  "name": "AI Ebook Creator",
+  "description": "A web application that guides users through creating an ebook from concept to content using the Gemini API.",
+  "requestFramePermissions": []
+}
